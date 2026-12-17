@@ -4,6 +4,15 @@ const mongoose = require("mongoose");
 const authRoutes = require("./routes/authroutes");
 const orderRoutes = require("./routes/orderRoutes");
 require("dotenv").config();
+console.log(
+  "MongoDB URI exists:",
+  Boolean(process.env.MONGODB_URI)
+);
+
+console.log(
+  "MongoDB URI scheme:",
+  process.env.MONGODB_URI?.split("://")[0] || "MISSING"
+);
 
 const app = express();
 
