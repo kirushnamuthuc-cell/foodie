@@ -11,11 +11,11 @@ function AdminOrders() {
   const fetchOrders = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/orders"
+        "/api/orders"
       );
 
       const data = await response.json();
-
+https://foodie-sable-two.vercel.app
       if (!response.ok) {
         setMessage(
           data.message || "Failed to fetch orders."
@@ -52,7 +52,7 @@ function AdminOrders() {
   const updateStatus = async (orderId, newStatus) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/orders/${orderId}/status`,
+        `https://foodie-sable-two.vercel.app/api/orders/${orderId}/status`,
         {
           method: "PUT",
           headers: {

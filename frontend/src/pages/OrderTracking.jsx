@@ -13,7 +13,7 @@ function OrderTracking() {
     const fetchOrder = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/orders/${id}`
+          `https://foodie-sable-two.vercel.app/api/orders/${id}`
         );
 
         const data = await response.json();

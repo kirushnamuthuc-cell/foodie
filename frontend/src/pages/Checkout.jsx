@@ -37,7 +37,7 @@ function Checkout({ cart }) {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/orders",
+        "https://foodie-sable-two.vercel.app/api/orders",
         {
           method: "POST",
           headers: {
