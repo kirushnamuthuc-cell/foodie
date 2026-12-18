@@ -21,7 +21,7 @@ function MyOrders() {
         }
 
         const response = await fetch(
-          `http://localhost:5000/api/orders/my-orders/${encodeURIComponent(
+          `https://foodie-sable-two.vercel.app/api/orders/my-orders/${encodeURIComponent(
             savedUser.email
           )}`
         );
